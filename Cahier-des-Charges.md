@@ -7,6 +7,10 @@ Lors de l'atelier nouvelles technologies, il nous a été demandé de choisir un
 ##  3. Périmètre
 
 ##  4. Technologies utilisés
+* Dbeaver
+* Visual Studio Code
+* Git 
+* Langages : Php, SQL, Javascript
 
 ##  5. Description fonctionnelle des besoins
 
