@@ -18,4 +18,7 @@ Le projet s'adresse à la clientèle qui veut chercher un modèle de voiture
 
 ##  6. Ressource humaine
 
+Product owner : Mr. Henauer
+Développeur : Melany Duran
+
 ##  7. Description des livrables
