@@ -6,6 +6,8 @@ Lors de l'atelier nouvelles technologies, il nous a été demandé de choisir un
 
 ##  3. Périmètre
 
+Le projet s'adresse à la clientèle qui veut chercher un modèle de voiture 
+
 ##  4. Technologies utilisés
 * Dbeaver
 * Visual Studio Code
